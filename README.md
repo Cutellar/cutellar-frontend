@@ -1,5 +1,10 @@
 # Cutellar Frontend
 
+[![CI](https://github.com/Cutellar/cutellar-frontend/actions/workflows/ci.yml/badge.svg)](https://github.com/Cutellar/cutellar-frontend/actions/workflows/ci.yml)
+[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](LICENSE)
+[![Next.js](https://img.shields.io/badge/Next.js-15-black.svg)](https://nextjs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue.svg)](https://www.typescriptlang.org/)
+
 A decentralized marketplace for creator assets, built on the Stellar blockchain with Soroban smart contracts.
 
 Buy, sell, and license digital assets including music, video, images, 3D models, fonts, templates, and code. Smart contract-enforced licensing with instant payments and transparent derivative chains.
@@ -27,7 +32,7 @@ Buy, sell, and license digital assets including music, video, images, 3D models,
 
 | Layer | Technology |
 |---|---|
-| Framework | Next.js 16 (App Router) |
+| Framework | Next.js 15 (App Router) |
 | Language | TypeScript (strict) |
 | Styling | Tailwind CSS v4 |
 | State | Zustand, React Query v5 |
@@ -66,7 +71,7 @@ Buy, sell, and license digital assets including music, video, images, 3D models,
 ### Installation
 
 ```bash
-git clone https://github.com/cutellar/cutellar-frontend.git
+git clone https://github.com/Cutellar/cutellar-frontend.git
 cd cutellar-frontend
 npm install
 ```
@@ -133,4 +138,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for development setup and guidelines.
 
 ## License
 
-MIT License. See [LICENSE](LICENSE).
+GPL-3.0 License. See [LICENSE](LICENSE).
